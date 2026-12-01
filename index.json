@@ -97,8 +97,8 @@
       ],
       "recommendWhen": "the user works on a GitHub repository's issues or pull requests, such as reviewing a pull request, seeing what waits for their review, or fixing a failing check",
       "repo": "https://github.com/sodre90/mirador-github.git",
-      "release": "0.2.4",
-      "commit": "732226d4243d675ebe8a138d6455abeb5f23bc36",
+      "release": "0.2.5",
+      "commit": "0e01f21571f91a41c480bebc6491b6d47971f982",
       "api": 7,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><defs><linearGradient id=\"tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#57606a\"/><stop offset=\"1\" stop-color=\"#1f2328\"/></linearGradient></defs><rect width=\"48\" height=\"48\" rx=\"12\" fill=\"url(#tile)\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"15\" cy=\"13\" r=\"3.6\"/><circle cx=\"15\" cy=\"35\" r=\"3.6\"/><path d=\"M15 16.6v14.8\"/><path d=\"M33 31.4V20a4.5 4.5 0 0 0-4.5-4.5H23\"/><path d=\"m26 11.5-3.5 4 3.5 4\"/></g><circle cx=\"33\" cy=\"35\" r=\"3.6\" fill=\"#3fb950\" stroke=\"#3fb950\" stroke-width=\"1\"/></svg>",
       "screenshots": [
@@ -299,9 +299,16 @@
       ],
       "recommendWhen": "the user wants to spend fewer tokens, asks why a conversation costs so much, or hits usage limits",
       "repo": "https://github.com/sodre90/mirador-usage.git",
-      "release": "0.1.0",
-      "commit": "29ee86842bd6e923e7d6050d9bca6873dab76beb",
-      "api": 22,
+      "release": "0.2.0",
+      "commit": "0458a8cc629caaaca8ccdd29ace5be4493156c2e",
+      "api": 26,
+      "older": [
+        {
+          "release": "0.1.0",
+          "commit": "29ee86842bd6e923e7d6050d9bca6873dab76beb",
+          "api": 22
+        }
+      ],
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#5b5bd6\"/><path d=\"M14 42a18 18 0 0 1 36 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M32 42l9-11\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"42\" r=\"4\" fill=\"#fff\"/></svg>",
       "screenshots": [
         {
@@ -373,6 +380,33 @@
       ]
     },
     {
+      "name": "todo",
+      "title": "To-do",
+      "description": "Your own to-dos for each workspace, kept in Mirador with no account or service to sign in to. The workspace's To-do tab lists what's open, the soonest due first, with what's overdue or due today standing out: add one with its time in plain words (\"send the summary fri 14:00\"), tick it off, edit it, or undo. Agents reach them too: ask any conversation to note something for later, and a morning routine can list every workspace's to-dos for the day ahead.",
+      "recommendWhen": "the user wants to keep their own to-dos or reminders for a workspace, or have an agent note tasks and check what's due",
+      "repo": "https://github.com/sodre90/mirador-todo.git",
+      "release": "0.4.0",
+      "commit": "23f614d8df475ce8c9f023fd687fa96fe9f117a2",
+      "api": 25,
+      "older": [
+        {
+          "release": "0.2.0",
+          "commit": "eda9c2a2256cb81ce1f2f0b5d65d858e74a26387",
+          "api": 24
+        },
+        {
+          "release": "0.1.0",
+          "commit": "affdb727ad5013a5a6088044e3bda7097bba3c6c",
+          "api": 23
+        }
+      ],
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2e9e6b\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"34\" height=\"34\" rx=\"8\"/><path d=\"m23.5 32.5 6 6 11-12\"/></g></svg>",
+      "tagline": "Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach.",
+      "kinds": [
+        "canvas"
+      ]
+    },
+    {
       "name": "checklist",
       "title": "Checklist",
       "description": "A checklist of the steps of the agent's work beside the canvas, which the agent and the user tick as they go.",
@@ -407,8 +441,8 @@
       ],
       "recommendWhen": "the user wants code reviewed or explained",
       "repo": "https://github.com/sodre90/mirador-review.git",
-      "release": "1.0.14",
-      "commit": "0a71c240809e35f5b4d94b3a06d47fd653febdfb",
+      "release": "1.0.16",
+      "commit": "dc9239fec8702bed213d421873b9667b79038f70",
       "api": 3,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#7a5af8\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M23 20L13 32l10 12M41 20l10 12-10 12\"/></g><circle cx=\"32\" cy=\"32\" r=\"3.5\" fill=\"#fff\"/></svg>",
       "screenshots": [

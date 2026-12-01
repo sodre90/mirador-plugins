@@ -18,6 +18,7 @@ The plugins listed in Plugins… of [Mirador](https://github.com/sodre90/mirador
 | [Usage](https://github.com/sodre90/mirador-usage) | Where your conversations could spend fewer tokens, on the context meter with Compact now. |
 | [Routines](https://github.com/sodre90/mirador-routines) | Runs a prompt in a workspace on a schedule, each run a conversation of its own. |
 | [Spectra Council](https://github.com/akanto/spectra-council) | Several models review your code on their own, then argue out each finding. |
+| [To-do](https://github.com/sodre90/mirador-todo) | Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach. |
 | [Checklist](https://github.com/sodre90/mirador-checklist) | The steps of the agent's work, ticked as they go. Installed with Mirador. |
 | [Code review](https://github.com/sodre90/mirador-review) | Code reviews and guided tours of the code flow. Installed with Mirador. |
 
