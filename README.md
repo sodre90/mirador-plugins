@@ -8,6 +8,7 @@ The plugins listed in Plugins… of [Mirador](https://github.com/sodre90/mirador
 | --- | --- |
 | [Media](https://github.com/sodre90/mirador-media) | Edit a video or a photo with the agent. |
 | [Google Docs](https://github.com/sodre90/mirador-google-docs) | Edit a Google Doc with the agent; changes arrive as suggestions. |
+| [Google Sheets](https://github.com/sodre90/mirador-google-sheets) | Edit a Google Sheet or local `.xlsx` workbook with the agent; you approve each change before sending. |
 | [NeoManuscript](https://github.com/akanto/neo-manuscript) | A LaTeX and Markdown editor with a live PDF, which the agent edits with you. |
 | [GitHub](https://github.com/sodre90/mirador-github) | A workspace's GitHub issues and pull requests in a tab beside the chat. |
 | [Jira](https://github.com/sodre90/mirador-jira) | A workspace's Jira issues and sprint board in a tab beside the chat. |

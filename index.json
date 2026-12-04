@@ -59,6 +59,35 @@
       ]
     },
     {
+      "name": "google-sheets",
+      "title": "Google Sheets",
+      "description": "Edit a Google Sheet or local .xlsx workbook with the agent: it proposes values, formulas, notes, formatting, row or column inserts and deletes, and cell-pinned comments; you edit cells directly, approve each change, and Send writes them with conflict checks and undo.",
+      "recommendWhen": "the user wants to read, edit or review a Google Sheet or local .xlsx workbook, or answer its comments",
+      "repo": "https://github.com/sodre90/mirador-google-sheets.git",
+      "release": "1.0.0",
+      "commit": "3b2614d620bf0ce15f1204900cb216161de5b395",
+      "api": 28,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#188038\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"36\" height=\"36\" rx=\"4\"/><path d=\"M14 26h36M14 38h36M28 26v24\"/></g></svg>",
+      "tagline": "The agent proposes edits, rows, formats and comments on a Google Sheet or .xlsx; you approve what goes in.",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/proposed-changes.png",
+          "caption": "The agent's cell, formula and row changes show on the sheet and wait for you to approve them"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/comment-thread.png",
+          "caption": "Cell-pinned Google Sheets comments with the agent's reply waiting for approval"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/ask-the-agent.png",
+          "caption": "Select a range to format it or ask the agent about those cells"
+        }
+      ],
+      "kinds": [
+        "app"
+      ]
+    },
+    {
       "name": "neo-manuscript",
       "title": "NeoManuscript",
       "description": "Write LaTeX in Source or Visual mode, where headings, math and references show as they'll look. The PDF builds as you type (latexmk with MacTeX, or Tectonic), errors link to their lines, and double-clicking the PDF jumps to the source. Markdown files get the same modes and a live preview. The agent reads the document and edits it with you.",
