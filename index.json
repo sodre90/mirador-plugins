@@ -328,17 +328,22 @@
     {
       "name": "usage",
       "title": "Usage",
-      "description": "Where your conversations could spend fewer tokens, from the turns Mirador records with every agent: a large context every model request re-reads, and caches written again after breaks. The top finding waits on the context meter, with Compact now; /usage:usage_advice and an agent tool give the whole report.",
-      "tagline": "Where your conversations could spend fewer tokens, on the context meter with Compact now.",
+      "description": "See where your tokens, dollars and plan limits go across every profile, workspace, model, room and conversation. Includes a Usage window with Worth a look advice and visual usage_stats insights, per-conversation context and tool-bloat inspection (/usage:usage_inspect), and calibrated context-meter hints with Compact now.",
+      "tagline": "Usage dashboard, plan-limit pace, conversation breakdown, and token-saving advice across every agent.",
       "kinds": [
         "canvas"
       ],
       "recommendWhen": "the user wants to spend fewer tokens, asks why a conversation costs so much, or hits usage limits",
       "repo": "https://github.com/sodre90/mirador-usage.git",
-      "release": "0.2.0",
-      "commit": "0458a8cc629caaaca8ccdd29ace5be4493156c2e",
-      "api": 26,
+      "release": "0.3.0",
+      "commit": "641b0ff7df0255ca6e310328898d260482b383b4",
+      "api": 29,
       "older": [
+        {
+          "release": "0.2.0",
+          "commit": "0458a8cc629caaaca8ccdd29ace5be4493156c2e",
+          "api": 26
+        },
         {
           "release": "0.1.0",
           "commit": "29ee86842bd6e923e7d6050d9bca6873dab76beb",
