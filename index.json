@@ -222,16 +222,23 @@
     {
       "name": "delegate",
       "title": "Delegate",
-      "description": "Hand tasks to a conversation on another profile.",
-      "tagline": "Hand easy tasks to a conversation on another profile, such as a local model.",
+      "description": "Hand tasks to specialized profiles and models: a fast Scout for reading and search, an Advisor for second opinions on hard bugs and design choices, and a Reviewer for fresh-eyes diff reviews — plus ad-hoc delegation to any profile.",
+      "tagline": "Delegate scouting, advice and code review to specialized profiles and models.",
       "kinds": [
         "canvas"
       ],
       "recommendWhen": "the user wants tasks handed to another profile or a local model, or to save their main model's usage on easy ones",
       "repo": "https://github.com/sodre90/mirador-delegate.git",
-      "release": "0.4.4",
-      "commit": "563b8e164362b98b734ab2eee180ffe3bde3ea74",
-      "api": 9,
+      "release": "0.5.0",
+      "commit": "ddcb5912ca9e5ff70ada6f345da6bc78b1475688",
+      "api": 31,
+      "older": [
+        {
+          "release": "0.4.4",
+          "commit": "563b8e164362b98b734ab2eee180ffe3bde3ea74",
+          "api": 9
+        }
+      ],
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#d97706\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"18\" cy=\"32\" r=\"6\"/><circle cx=\"46\" cy=\"20\" r=\"6\"/><circle cx=\"46\" cy=\"44\" r=\"6\"/><path d=\"M24 29l16-7M24 35l16 7\"/></g></svg>",
       "screenshots": [
         {
