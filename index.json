@@ -97,8 +97,8 @@
       ],
       "recommendWhen": "the user wants to write or edit a LaTeX or Markdown document, such as a paper, and see its PDF or preview as it changes",
       "repo": "https://github.com/akanto/neo-manuscript.git",
-      "release": "0.3.3",
-      "commit": "f5a9b3cf0c41a45b7c0a74666628a10eee8837ab",
+      "release": "0.3.4",
+      "commit": "544ef281f2fca7662f2d35cb5206362aa7bd4e70",
       "api": 21,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1024\" height=\"1024\" viewBox=\"0 0 1024 1024\"><defs><radialGradient id=\"bg\" cx=\"0.4\" cy=\"0.3\" r=\"0.9\"><stop offset=\"0\" stop-color=\"#24375e\"/><stop offset=\"1\" stop-color=\"#0c1220\"/></radialGradient><linearGradient id=\"page\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbf8f1\"/><stop offset=\"1\" stop-color=\"#efe9dc\"/></linearGradient></defs><rect x=\"100\" y=\"100\" width=\"824\" height=\"824\" rx=\"185\" fill=\"url(#bg)\"/><rect x=\"268\" y=\"196\" width=\"488\" height=\"632\" rx=\"36\" fill=\"url(#page)\"/><text x=\"512\" y=\"600\" text-anchor=\"middle\" font-family=\"'Iowan Old Style', Palatino, Georgia, serif\" font-size=\"400\" font-weight=\"700\" fill=\"#1d2b4a\">N</text><rect x=\"340\" y=\"690\" width=\"344\" height=\"22\" rx=\"11\" fill=\"#ffd479\"/><rect x=\"340\" y=\"740\" width=\"250\" height=\"22\" rx=\"11\" fill=\"#ffd479\" opacity=\".6\"/></svg>",
       "screenshots": [
@@ -401,28 +401,28 @@
     {
       "name": "spectra-council",
       "title": "Spectra Council",
-      "description": "Ask one AI for a review and you get one opinion, delivered with full confidence. Spectra Council seats several, each on a profile of yours with the model and effort you choose: Claude, Codex, a local model. Each reviews a repository, a folder or a document on its own and reports findings with evidence; then, round by round, they back or challenge each other's. Every finding ends agreed, confirmed, disputed or withdrawn, and dissent stays on the record as a minority report. You accept, dismiss or defer each one; the agent or a fixer profile fixes the accepted ones, or files them as beads issues, and the reviewers re-check the fixes.",
-      "tagline": "Several models review your code or documents on their own, then argue out each finding.",
+      "description": "Ask one AI for a review and you get one opinion, delivered with full confidence. Spectra Council seats several, each on a profile of yours with the model and effort you choose: Claude, Codex, a local model. Each reviews a repository, a folder or a document on its own and reports findings with evidence; then, round by round, they back or challenge each other's. Every finding ends agreed, confirmed, disputed or withdrawn, and dissent stays on the record as a minority report. You accept, dismiss or defer each one; the agent or a fixer profile fixes the accepted ones, or files them as beads issues, and the reviewers re-check the fixes. A research council researches a question on the web instead: each seat checks the others' sources, the claims are argued out the same way, and one editor writes one sourced answer, with every claim's status and dissent kept.",
+      "tagline": "Several models review your code or documents, or research a question, then argue out each finding.",
       "kinds": [
         "canvas"
       ],
       "recommendWhen": "the user wants a review from more than one model or agent, a second opinion on a review, or findings that are argued out with evidence before anything is fixed",
       "repo": "https://github.com/akanto/spectra-council.git",
-      "release": "0.4.1",
-      "commit": "fbef7386189281f3b550d1d2fa801bbfc1ef0fbc",
+      "release": "0.4.2",
+      "commit": "6f0d98006ffa5a3ee053934941896674a6c72487",
       "api": 8,
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1024\" height=\"1024\" viewBox=\"0 0 1024 1024\"><defs><radialGradient id=\"bg\" cx=\"0.4\" cy=\"0.3\" r=\"0.9\"><stop offset=\"0\" stop-color=\"#24375e\"/><stop offset=\"1\" stop-color=\"#0c1220\"/></radialGradient><linearGradient id=\"table\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbf8f1\"/><stop offset=\"1\" stop-color=\"#efe9dc\"/></linearGradient></defs><rect x=\"100\" y=\"100\" width=\"824\" height=\"824\" rx=\"185\" fill=\"url(#bg)\"/><circle cx=\"512\" cy=\"222\" r=\"62\" fill=\"#ff6b6b\"/><circle cx=\"788\" cy=\"422\" r=\"62\" fill=\"#ffb347\"/><circle cx=\"682\" cy=\"747\" r=\"62\" fill=\"#ffd93d\"/><circle cx=\"342\" cy=\"747\" r=\"62\" fill=\"#5ad18a\"/><circle cx=\"236\" cy=\"422\" r=\"62\" fill=\"#5aa9ff\"/><circle cx=\"512\" cy=\"512\" r=\"180\" fill=\"url(#table)\"/><text x=\"512\" y=\"605\" text-anchor=\"middle\" font-family=\"'Iowan Old Style', Palatino, Georgia, serif\" font-size=\"270\" font-weight=\"700\" fill=\"#1d2b4a\">S</text></svg>",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1024\" height=\"1024\" viewBox=\"0 0 1024 1024\">\n  <defs>\n    <radialGradient id=\"bg\" cx=\"0.4\" cy=\"0.3\" r=\"0.9\"><stop offset=\"0\" stop-color=\"#24375e\"/><stop offset=\"1\" stop-color=\"#0c1220\"/></radialGradient>\n    <linearGradient id=\"table\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbf8f1\"/><stop offset=\"1\" stop-color=\"#efe9dc\"/></linearGradient>\n  </defs>\n  <rect x=\"100\" y=\"100\" width=\"824\" height=\"824\" rx=\"185\" fill=\"url(#bg)\"/>\n  <circle cx=\"512\" cy=\"222\" r=\"62\" fill=\"#ff6b6b\"/>\n  <circle cx=\"788\" cy=\"422\" r=\"62\" fill=\"#ffb347\"/>\n  <circle cx=\"682\" cy=\"747\" r=\"62\" fill=\"#ffd93d\"/>\n  <circle cx=\"342\" cy=\"747\" r=\"62\" fill=\"#5ad18a\"/>\n  <circle cx=\"236\" cy=\"422\" r=\"62\" fill=\"#5aa9ff\"/>\n  <circle cx=\"512\" cy=\"512\" r=\"180\" fill=\"url(#table)\"/>\n  <text x=\"512\" y=\"605\" text-anchor=\"middle\" font-family=\"'Iowan Old Style', Palatino, Georgia, serif\" font-size=\"270\" font-weight=\"700\" fill=\"#1d2b4a\">S</text>\n</svg>",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/akanto/spectra-council/v0.3.3/screenshots/workspace.png",
+          "url": "https://raw.githubusercontent.com/akanto/spectra-council/6f0d98006ffa5a3ee053934941896674a6c72487/screenshots/workspace.png",
           "caption": "Each reviewer investigates on its own, with the review's steps along the top"
         },
         {
-          "url": "https://raw.githubusercontent.com/akanto/spectra-council/v0.3.3/screenshots/council.png",
+          "url": "https://raw.githubusercontent.com/akanto/spectra-council/6f0d98006ffa5a3ee053934941896674a6c72487/screenshots/council.png",
           "caption": "The council backs or challenges each finding with evidence, round by round"
         },
         {
-          "url": "https://raw.githubusercontent.com/akanto/spectra-council/v0.3.3/screenshots/ruling.png",
+          "url": "https://raw.githubusercontent.com/akanto/spectra-council/6f0d98006ffa5a3ee053934941896674a6c72487/screenshots/ruling.png",
           "caption": "Every finding settled, dissent kept; you accept, dismiss or defer, and the agent fixes"
         }
       ]
@@ -520,8 +520,8 @@
       ],
       "recommendWhen": "the user wants code reviewed or explained",
       "repo": "https://github.com/sodre90/mirador-review.git",
-      "release": "1.0.21",
-      "commit": "8fbeef844922fc87264ef0687269a0397543adc8",
+      "release": "1.0.23",
+      "commit": "35469fa0a701bf6ff406567c17ef731908e7242c",
       "api": 3,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#7a5af8\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M23 20L13 32l10 12M41 20l10 12-10 12\"/></g><circle cx=\"32\" cy=\"32\" r=\"3.5\" fill=\"#fff\"/></svg>",
       "screenshots": [
