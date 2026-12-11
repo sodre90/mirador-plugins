@@ -457,6 +457,35 @@
       ]
     },
     {
+      "name": "commander",
+      "title": "Commander",
+      "description": "Browse, compare, copy, move, rename, search, preview, edit, and archive files across your machine with classic Total Commander keyboard shortcuts (F3–F8, Tab, Space, Alt+F7, Ctrl+M, Shift+F2), Quick View, rich HTML/Markdown/media previews, and direct Mirador workspace and chat hand-off.",
+      "recommendWhen": "the user wants a Total Commander-style dual-pane file manager to browse, compare, search, batch-rename, archive, or preview files alongside their chat",
+      "repo": "https://github.com/sodre90/mirador-commander.git",
+      "release": "0.1.0",
+      "commit": "7a6576a2018959d72bc43764446a641ac4854257",
+      "api": 14,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><linearGradient id=\"tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2b6ef2\"/><stop offset=\"1\" stop-color=\"#173e99\"/></linearGradient></defs><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#tile)\"/><rect x=\"10\" y=\"13\" width=\"44\" height=\"38\" rx=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\"/><path d=\"M32 13v38M10 22h44\" stroke=\"#fff\" stroke-width=\"2.8\"/><rect x=\"13.5\" y=\"26.5\" width=\"15\" height=\"5.5\" rx=\"1.8\" fill=\"#fbbf24\"/><g stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M15 38h12M15 44h9\" opacity=\".85\"/><path d=\"M37 29h12M37 36.5h12M37 44h8\" opacity=\".85\"/></g></svg>",
+      "tagline": "Total Commander-style dual-pane file manager in a workspace tab and standalone window.",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/7a6576a2018959d72bc43764446a641ac4854257/screenshots/dual-pane-commander.png",
+          "caption": "Dual-pane file manager with tabs, selection totals, and classic F3–F8 function keys"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/7a6576a2018959d72bc43764446a641ac4854257/screenshots/markdown-viewer.png",
+          "caption": "Built-in viewer for Markdown, rendered HTML, audio, video, images, code, and hex"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/7a6576a2018959d72bc43764446a641ac4854257/screenshots/multi-rename.png",
+          "caption": "Multi-Rename Tool with mask tokens, regex replace, live preview, and one-click Undo"
+        }
+      ],
+      "kinds": [
+        "canvas"
+      ]
+    },
+    {
       "name": "checklist",
       "title": "Checklist",
       "description": "A checklist of the steps of the agent's work beside the canvas, which the agent and the user tick as they go.",

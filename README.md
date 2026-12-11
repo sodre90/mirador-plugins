@@ -20,6 +20,7 @@ The plugins listed in Plugins… of [Mirador](https://github.com/sodre90/mirador
 | [Routines](https://github.com/sodre90/mirador-routines) | Runs a prompt in a workspace on a schedule, each run a conversation of its own. |
 | [Spectra Council](https://github.com/akanto/spectra-council) | Several models review your code on their own, then argue out each finding. |
 | [To-do](https://github.com/sodre90/mirador-todo) | Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach. |
+| [Commander](https://github.com/sodre90/mirador-commander) | Total Commander-style dual-pane file manager in a workspace tab and standalone window. |
 | [Checklist](https://github.com/sodre90/mirador-checklist) | The steps of the agent's work, ticked as they go. Installed with Mirador. |
 | [Code review](https://github.com/sodre90/mirador-review) | Code reviews and guided tours of the code flow. Installed with Mirador. |
 
